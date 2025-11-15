@@ -1,3 +1,5 @@
 #Readme - HARSH'S CODE
 
-THIS IS HARSG
+THIS IS HARSH G
+
+## Let me walk you through this
